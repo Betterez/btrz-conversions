@@ -10,7 +10,8 @@
     "test": "node --test test/conversions_test.js",
     "tdd": "node --test --watch test/conversions_test.js",
     "preversion": "npm test",
-    "postversion": "git push origin main && git push --tags"
+    "postversion": "git push origin main && git push --tags",
+    "prepare": "git config core.hooksPath .githooks"
   },
   "repository": {
     "type": "git",
